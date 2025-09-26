@@ -1,0 +1,4 @@
+mcp[cli]>=1.12.3
+requests>=2.32.4
+fastmcp
+pyjwt>=2.10.1

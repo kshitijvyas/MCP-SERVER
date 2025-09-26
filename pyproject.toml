@@ -1,0 +1,31 @@
+[project]
+name = "mcp-caresmartz360"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mcp[cli]>=1.12.3",
+    "requests>=2.32.4",
+    "fastmcp",
+    "pyjwt>=2.10.1",
+]
+
+#Create the mcp-server which tells the deployment manager to go to the mcpserver folder then to main.py and run the main function
+
+[project.scripts]
+mcp-server = "mcpserver.__main__:main"  
+
+# necessary to run the requires tools
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+# this tells the code is in the src folder
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
